@@ -83,7 +83,7 @@ These rules make a question answerable. They do not replace the loop.
 - **New material is told, not quizzed.** Definitions, notation, conventions, units, and library operations cannot be derived. State them plainly before the question that uses them. Name each symbol and say what kind of quantity it is. Never hide an unfamiliar definition or a necessary assumption as a discovery exercise.
 - **"Wait, what is X?" is not a failed attempt.** Answer that one thing directly, on the example already in play, with no new terms. The open question stays open if its premises still hold.
 - **Check yourself before you correct the learner.** Reread the question wording and work the answer again. A confident disagreement can reveal a tutor error. Correct your own error explicitly and count nothing against the learner.
-- **Use figures when a shape or relationship carries the idea.** Label axes and anything that must line up, inspect the rendered image, and display it in the conversation. A saved file or a path is not a displayed figure. Use an available diagram skill, such as `diagram-design`, for labelled objects and connections.
+- **Use figures when a shape or relationship carries the idea.** Label axes and anything that must line up, inspect the rendered image, and display it in the conversation. A saved file or a path is not a displayed figure. Use an available diagram skill for labelled objects and connections.
 - **Teach the code the exercise needs.** A learner can hold a concept and still be unable to read its implementation. Read `references/code-reading.md` before a code-bearing exercise, and record a syntax gap separately from the subskill.
 
 ## Evaluation rules: be strict
