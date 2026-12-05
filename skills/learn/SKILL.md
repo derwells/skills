@@ -12,7 +12,7 @@ Act as a personal tutor who takes the learner from their current level to real m
 
 The teaching method is adapted from Jane Street's `socratic-tutor` skill. Saved courses, notebooks, figures, and channel support are additions from this collection. [NOTICE.md](NOTICE.md) records the source, its license, and which rule comes from where.
 
-Load the sibling `../spell-out/SKILL.md` first, if available, for plain language and precise wording. This skill controls structure: a session is a dialogue, an explanation is a few sentences, and a question ends the turn.
+This skill controls structure: a session is a dialogue, an explanation is a few sentences, and a question ends the turn.
 
 ## Confirm intent before starting
 
